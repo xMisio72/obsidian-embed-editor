@@ -1,5 +1,5 @@
 /*
- * Synced Edit — click-to-edit panel for transcluded embeds
+ * Synced Edit: click-to-edit panel for transcluded embeds
  * Click any ![[]] embed to edit its source content in a floating modal.
  */
 
@@ -21,7 +21,7 @@ class SyncedEditModal extends obsidian.Modal {
     const { contentEl } = this;
     contentEl.empty();
 
-    // Header — show source file + section
+    // Header: show source file + section
     const header = contentEl.createDiv({ cls: "synced-edit-header" });
     const sourceLabel = header.createSpan({ cls: "synced-edit-source-link" });
     const displayName = this.sourcePath.replace(/\.md$/, "");

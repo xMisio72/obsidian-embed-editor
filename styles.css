@@ -1,4 +1,4 @@
-/* Synced Edit — Obsidian source-view styled editor */
+/* Synced Edit: Obsidian source-view styled editor */
 
 .synced-edit-modal {
   max-width: 750px;
@@ -55,7 +55,7 @@
   display: inline-block;
 }
 
-/* Editor area — scrollable container */
+/* Editor area: scrollable container */
 .synced-edit-editor-wrap {
   min-height: 120px;
   max-height: 60vh;

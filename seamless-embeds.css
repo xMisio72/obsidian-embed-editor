@@ -1,5 +1,5 @@
-/* Seamless Embeds — make ![[]] transclusions look like inline text
-   Scoped to markdown views only — excludes Canvas */
+/* Seamless Embeds: make ![[]] transclusions look like inline text
+   Scoped to markdown views only, excludes Canvas */
 
 /* Red synced-block frame */
 .markdown-reading-view .markdown-embed,
@@ -24,7 +24,7 @@
   display: none !important;
 }
 
-/* Remove internal scrollbar — let content flow naturally */
+/* Remove internal scrollbar, let content flow naturally */
 .markdown-reading-view .markdown-embed .markdown-embed-content,
 .markdown-source-view .markdown-embed .markdown-embed-content {
   max-height: none !important;

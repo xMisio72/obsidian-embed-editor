@@ -1,9 +1,9 @@
 {
   "id": "embed-editor",
   "name": "Embed Editor",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minAppVersion": "1.0.0",
-  "description": "Notion-style synced blocks. Click any transclusion (![[note]]) to edit its source in a floating panel — edit embeds in place.",
+  "description": "Notion-style synced blocks. Click any transclusion (![[note]]) to edit its source in place, in a floating panel.",
   "author": "xMisio72",
   "authorUrl": "https://github.com/xMisio72",
   "isDesktopOnly": false

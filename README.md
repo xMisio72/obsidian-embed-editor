@@ -1,8 +1,8 @@
 # Embed Editor for Obsidian
 
-**Notion-style synced blocks for Obsidian.** Click any transcluded embed (`![[]]`) to edit its source content in a floating panel — no more navigating away from your current note.
+**Notion-style synced blocks for Obsidian.** Click any transcluded embed (`![[]]`) to edit its source content in a floating panel, without leaving your current note.
 
-Obsidian's transclusion (`![[note]]`, `![[note#heading]]`, `![[note#^block]]`) lets you display content from other notes inline. But editing that content requires navigating to the source file first. **Embed Editor** closes that gap: click the embed, edit in place, save — the source file and all embeds update instantly.
+Obsidian's transclusion (`![[note]]`, `![[note#heading]]`, `![[note#^block]]`) lets you display content from other notes inline. But editing that content requires navigating to the source file first. **Embed Editor** closes that gap: click the embed, edit in place and save. The source file and all embeds update instantly.
 
 ![Embeds rendered inline with red synced-block borders](screenshots/embed-overview.png)
 
@@ -14,23 +14,23 @@ Obsidian's transclusion (`![[note]]`, `![[note#heading]]`, `![[note#^block]]`) l
 
 ## Features
 
-- **Click-to-edit** — Click any transcluded embed to open a floating editor panel
-- **All transclusion types** — Works with full notes (`![[note]]`), heading sections (`![[note#heading]]`), and block references (`![[note#^blockid]]`)
-- **Source-view editor** — Line numbers, monospace font, tab support — styled to match Obsidian's native editor
-- **Keyboard shortcuts** — `Ctrl/Cmd+Enter` to save, `Escape` to cancel
-- **Unsaved changes indicator** — Blue dot appears when you've made edits
-- **Click source link** — Header shows the source file path; click it to navigate to the source note
-- **Hover hints** — Embeds show a subtle outline on hover so you know they're clickable
-- **Theme-aware** — Inherits all colors from your current Obsidian theme
-- **Canvas-safe** — Does not affect Canvas card styling
+- **Click-to-edit:** click any transcluded embed to open a floating editor panel
+- **All transclusion types:** works with full notes (`![[note]]`), heading sections (`![[note#heading]]`), and block references (`![[note#^blockid]]`)
+- **Source-view editor:** line numbers, monospace font and tab support, styled to match Obsidian's native editor
+- **Keyboard shortcuts:** `Ctrl/Cmd+Enter` to save, `Escape` to cancel
+- **Unsaved changes indicator:** a blue dot appears when you've made edits
+- **Click source link:** the header shows the source file path; click it to navigate to the source note
+- **Hover hints:** embeds show a subtle outline on hover so you know they're clickable
+- **Theme-aware:** inherits all colors from your current Obsidian theme
+- **Canvas-safe:** does not affect Canvas card styling
 
 ## Bonus: Seamless Embeds CSS Snippet
 
-The repo includes `seamless-embeds.css` — a CSS snippet that makes transclusions look like native content instead of boxed embeds:
+The repo includes `seamless-embeds.css`, a CSS snippet that makes transclusions look like native content instead of boxed embeds:
 
 - Removes the default embed border, title bar, link icon, and scroll container
 - Adds a clean red border frame (similar to Notion's synced blocks)
-- Scoped to markdown views only — does **not** affect Canvas
+- Scoped to markdown views only (does **not** affect Canvas)
 
 ## Installation
 
@@ -73,7 +73,7 @@ Embed Editor registers a click handler on embed elements. When you click:
 4. On save, it splices your edits back into the exact line range in the source file
 5. Obsidian's built-in reactivity re-renders the embed with the updated content
 
-The plugin uses Obsidian's metadata cache for heading lookups and the Vault API for file reads/writes — no external dependencies.
+The plugin uses Obsidian's metadata cache for heading lookups and the Vault API for file reads/writes. It has no external dependencies.
 
 ## Compatibility
 
