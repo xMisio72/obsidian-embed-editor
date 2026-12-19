@@ -8,7 +8,7 @@ Obsidian's transclusion (`![[note]]`, `![[note#heading]]`, `![[note#^block]]`) l
 
 **Click any embed to open the floating editor:**
 
-![Floating editor panel with line numbers and save/cancel](screenshots/editor-panel.png)
+![Floating editor panel with save and cancel buttons](screenshots/editor-panel.png)
 
 ---
 
@@ -16,7 +16,7 @@ Obsidian's transclusion (`![[note]]`, `![[note#heading]]`, `![[note#^block]]`) l
 
 - **Click-to-edit:** click any transcluded embed to open a floating editor panel
 - **All transclusion types:** works with full notes (`![[note]]`), heading sections (`![[note#heading]]`), and block references (`![[note#^blockid]]`)
-- **Source-view editor:** line numbers, monospace font and tab support, styled to match Obsidian's native editor
+- **Source-view editor:** monospace font and tab support, styled to match Obsidian's native editor
 - **Keyboard shortcuts:** `Ctrl/Cmd+Enter` to save, `Escape` to cancel
 - **Unsaved changes indicator:** a blue dot appears when you've made edits
 - **Click source link:** the header shows the source file path; click it to navigate to the source note
